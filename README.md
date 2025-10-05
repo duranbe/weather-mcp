@@ -1,7 +1,7 @@
 
 ## MCP 
 
-
+https://modelcontextprotocol.io/docs/develop/build-server
 
 #### How does Claude Desktop or any other tools (Amazon Q) - knows about MCP 
 
